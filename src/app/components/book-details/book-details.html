@@ -1,0 +1,41 @@
+<div class="container mt-5" *ngIf="book">
+
+    <div class="row">
+
+        <div class="col-md-4">
+
+            <img
+                [src]="book.image"
+                class="img-fluid rounded shadow"
+                alt="Book Cover">
+
+        </div>
+
+        <div class="col-md-8">
+
+            <h2>{{ book.title }}</h2>
+
+            <hr>
+
+            <h5><strong>Author:</strong> {{ book.author }}</h5>
+
+            <h5><strong>Category:</strong> {{ book.category }}</h5>
+
+            <h5><strong>Rating:</strong> ⭐ {{ book.rating }}</h5>
+
+            <h3 class="text-primary">₹{{ book.price }}</h3>
+
+            <p class="text-success">
+                {{ book.stock }}
+            </p>
+
+            <button class="btn btn-success btn-lg"
+            (click)="addToCart()">
+                Add To Cart
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
